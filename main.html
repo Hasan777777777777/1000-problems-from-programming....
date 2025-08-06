@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documenty</title>
+</head>
+<body>
+
+    <script>
+        let L = 153;
+        let fullMeters = Math.floor(L / 100);
+        console.log("Integer1: To'liq metrlar soni:", fullMeters);
+
+        let M = 4500;
+        let fullTons = Math.floor(M / 1000);
+        console.log("Integer2: To'liq tonnalarga aylantirilgan massa:", fullTons);
+
+        let fileSize = 10496;
+        let fullKb = Math.floor(fileSize / 1024);
+        console.log("Integer3: To'liq kilobaytlar soni:", fullKb);
+
+        let A = 250;
+        let B = 40;
+        let segments = Math.floor(A / B);
+        console.log("Integer4: To'liq segmentlar soni:", segments);
+
+        let remainder = A % B;
+        console.log("Integer5: Qolgan bo'sh qism uzunligi:", remainder);
+
+        let number6 = 56;
+        let tens6 = Math.floor(number6 / 10);
+        let ones6 = number6 % 10;
+        console.log("Integer6: Chap raqam (onliklar):", tens6);
+        console.log("Integer6: O'ng raqam (birliklar):", ones6);
+
+        let number7 = 39;
+        let tens7 = Math.floor(number7 / 10);
+        let ones7 = number7 % 10;
+        let sum7 = tens7 + ones7;
+        let product7 = tens7 * ones7;
+        console.log("Integer7: Raqamlar yig'indisi:", sum7);
+        console.log("Integer7: Raqamlar ko'paytmasi:", product7);
+
+        let swapNumber = 56;
+        let tens8 = Math.floor(swapNumber / 10);
+        let ones8 = swapNumber % 10;
+        let swappedNumber = ones8 * 10 + tens8;
+        console.log("Integer8: Raqamlar joylashtirilgan son:", swappedNumber);
+    </script>
+
+</body>
+</html>
